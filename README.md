@@ -1,4 +1,3 @@
 # GDP-YOLO
 GDP-YOLO: A Lightweight Nighttime Infrared Ship Detection Network
-
-**The code will be made publicly available following the official publication of the paper.**
+2026 International Conference on Intelligent Computing, July 22-26, 2026, Toronto, Canada
